@@ -1,0 +1,31 @@
+                         **INBUILT FUNCTIONS**
+
+. Python built-in functions are pre-defined functions built directly into the Python interpreter.
+.Totally there are 64 in buit functions in total but we use only few as a beginner
+. there are few types  1) core functions
+                       2)math functions 
+1> MATH FUNCTIONS 
+ 
+ 1) abs(): it is used to print only the number not the sign 
+            print(abs(-10))
+ 2) pow() : pow(base,exponential)
+     eg: print(pow(2,3))=2^3=8
+ 3)round() : print(round(3.14145,2) 
+     it returns only 2 digits after the decimal that is only 3.14 
+4)divmod() : it gives the index number
+
+
+2> CORE FUNCTIONS
+
+1>print(): it is used to print the statement
+2> len (): we use length to find the length of the given figure 
+3>type(): it used to find the type of class
+4>id()  : to find the unique memory address
+5>help(): it is used to know about string
+
+3> ITERABLES
+ENUMERATE : GIVES THE INDEX NO
+ZIP: COMBINES THE TWO TABLES AND GIVES AS ONE
+ MAP:USED FOR MAPPING
+FILTER: FITERS THE GIVEN CONDITIONS 
+SORTED: SORTS INTO ACESDING AND DECENDING ORDER 
